@@ -12,4 +12,4 @@ This section displays what's in the player's inventory. Each item is displayed a
 
 ## `<div id="map_panel">`, aka `map_panel`, the Map area
 
-This section of the page is where the map will go.
+This section of the page is where the map will go. The map is a grid of grey ASCII characters. The player is represented with a black § character. Landmarks are also black.
