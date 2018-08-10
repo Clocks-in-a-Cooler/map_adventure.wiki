@@ -6,6 +6,8 @@ These files are found in the `javascript` folder of the repository.
 
 I'll (briefly) talk about them here in alphabetical order.
 
+> see also: Inventory
+
 ---
 
 ## `engine.js` &mdash; handling messages, logging, and save codes
@@ -38,8 +40,12 @@ Support for setting and tracking quests will be added in the future.
 
 `map_panel_manager.js` renders map onto the map panel (that big square in the middle of the page). It takes a map, splits it into rows, highlights landmarks, and writes them to the map panel.
 
+> for actually generating and interacting with maps, see Maps.
+
 ---
 
 ## `scene_handler.js` &mdash; handling scenes
 
 A scene is a white box, on top of a translucent white overlay. To handle this, `scene_handler.js` first draws the overlay, then the scene box, and then fills the scene box in. It changes the scene by changing the text and buttons in the scene box (and leaves the rest alone.) Ending the scene means deleting the scene box and the overlay, so the player can go back to the map.
+
+> if you're looking for how scenes are stored, see Scenes.
