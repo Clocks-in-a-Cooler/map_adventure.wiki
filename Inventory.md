@@ -4,7 +4,7 @@
 
 The inventory is both a collection of the player's items and the panel that displays that collection.
 
-Use:
+Functions:
 
 - `add_item()` to add a number of the same item. If you want to add 3 meats, then write `add_item('meat', 3);`. To remove some items, simply use a negative number. For example, `add_item('meat', -10);` removes 10 meats.
 

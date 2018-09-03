@@ -34,10 +34,38 @@ The `Map` constructor returns a new map, complete with:
 
 - `place_player()`&mdash;use this to place the player on the map. Note that you can set the player's position on the map (also known as teleportation).
 
-- `move_up()`, `move_down()`, `move_left()`, `move_right()`&mdash;use these to move the player on the map, one square at a time
+- `move_up()`, `move_down()`, `move_left()`, `move_right()`&mdash;moves the player on the map, one square at a time
 
-The rest of the file is a template for special tiles.
+---
+
+# Special tiles
+
+Special tiles are represented by a `Special_tile` object. Each special tile will look something like this:
+
+```javascript
+var special_tile = {
+    name: "name", /* the name of the special tile */
+    action: function() {
+        something_happens('blah', 'blah...');
+
+        /* whatever you want happening when the player moves into the special tile */
+    },
+};
+```
+
+When the player moves into the special tile, `action()` is executed.
+
+__Note:__ `action()` can contain several functions. Simply wrap them in something like this:
+
+```javascript
+function() {
+    function_one();
+    function_two(arguments);
+},
+```
 
 ---
 
 `generate_map.js` contains methods for generating maps, such as a prison mine map.
+
+If you want a blank map, `generate_blank_map()` has that covered.

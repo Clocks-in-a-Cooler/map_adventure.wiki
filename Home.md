@@ -1,15 +1,9 @@
 Welcome to the map_adventure wiki!
 
-Here, you'll find the documentation for the code I use.
+![a screenshot](main_screenshot.png)
 
-You're also welcome to use any part of it in any way you want, since the whole project is in the public domain. (thanks to the Unlicense).
+Here, you'll find the documentation for the code used.
 
-here are the parts of the game:
+You're also welcome to use any part of it in any way you want, since the whole project is in the public domain. (thanks to [the Unlicense](https://unlicense.org/)).
 
-- Game Engine
-
-- Mapping
-
-- Webpage
-
-- HTML Styles
+For a brief introduction to what you're going to see, reading README.md in the main repository is recommended.

@@ -1,6 +1,28 @@
-# Scenes format
+# The scene handler &mdash; `scene_handler.js`
 
-> for handling scenes, see `scene_handler.js` in Game Engine
+`scene_handler`, abbreviated to `SH`, displays scenes in something similar to [Java's card layout](https://docs.oracle.com/javase/tutorial/uiswing/layout/card.html), or what you would see on those step-by-step installers:
+
+![a step-by-step installer](step-by-step.jpg)
+
+<br />
+
+Except like this:
+
+![a scene](scene.png)
+
+## Parts
+
+- `create_scene()` &mdash; starts a scene.
+
+- `next_scene()` &mdash; when the player hits the "next!" button. (see image above)
+
+- `create_scene_content()` &mdash; checks for every part of a scene. Then creates the parts that exist. For example, if a scene has loot, loot is generated; otherwise, loot is not generated.
+
+These functions are used, but [cannot be accessed](https://stackoverflow.com/questions/50101003/using-iifes-in-js-for-protecting-data-by-creating-private-variables):
+
+---
+
+# Scene format
 
 A scene needs to be in the correct format for the scene handler to interpret it properly.
 
@@ -32,7 +54,7 @@ example_scene = {
             'next_scene': {
                 'one': 0.4,
                 'two': 0.6,
-                /* otherwise, use the name of the next part(s) and the chance of getting them. plase make sure the chances add up to 1 */
+                /* otherwise, use the name of the next part(s) and the chance of getting them. please make sure the chances add up to 1 */
             }
         },
     },
@@ -46,3 +68,5 @@ example_scene = {
     }
 }
 ```
+
+At the very least, have a `title`. In `scenes`, have a `start`-ing scene and an `end` button somewhere.
